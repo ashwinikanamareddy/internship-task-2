@@ -1,0 +1,17 @@
+{
+  "name": "task-2-internship",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "nunjucks": "^3.2.4"
+  }
+}
